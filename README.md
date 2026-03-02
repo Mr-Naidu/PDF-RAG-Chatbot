@@ -1,13 +1,13 @@
-# 🔭 Orion's Gaze
+# 🔭 PDF-RAG-Chatbot
 
-**A Streamlit-powered RAG Chatbot that lets you chat with your PDFs using Gemini + LangChain.**  
+**A RAG Chatbot that lets you chat with your PDFs using Gemini + LangChain.**  
 Upload documents, ask questions, and get context-aware answers — powered by **vector search**, **embeddings**, and **Google Gemini 2.5**.
 
 ---
 
 ## 🚀 Overview
 
-**Orion's Gaze** is an intelligent document analysis and Q&A assistant that uses **Retrieval-Augmented Generation (RAG)** to combine the power of **local embeddings** with **LLM reasoning**.
+** PDF-RAG-Chatbot** is an intelligent document analysis and Q&A assistant that uses **Retrieval-Augmented Generation (RAG)** to combine the power of **local embeddings** with **LLM reasoning**.
 
 It allows users to:
 - Upload **PDF documents**.
